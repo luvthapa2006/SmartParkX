@@ -1,0 +1,9 @@
+[ENTRY]  TxnID=TXN855658  Vehicle=MH12AB1234  Type=Car  Slot=1  Time=17-Apr-2026  09:04 am
+[ENTRY]  TxnID=TXN894192  Vehicle=MH07  Type=Car  Slot=2  Time=17-Apr-2026  09:04 am
+[ENTRY]  TxnID=TXN127714  Vehicle=MH12  Type=Car  Slot=1  Time=17-Apr-2026  09:08 am
+[EXIT]   TxnID=TXN127714  Vehicle=MH12  Slot=1  Entry=17-Apr-2026  09:08 am  Exit=17-Apr-2026  09:09 am  Fee=Rs.75.00
+[ENTRY]  TxnID=TXN754443  Vehicle=UK07  Type=Car  Slot=1  Time=21-Apr-2026  04:05 pm
+[EXIT]   TxnID=TXN754443  Vehicle=UK07  Slot=1  Entry=21-Apr-2026  04:05 pm  Exit=21-Apr-2026  04:06 pm  Fee=Rs.50.00
+[ENTRY]  TxnID=TXN735731  Vehicle=UK07123  Type=Bike  Slot=1  Time=23-Apr-2026  05:48 pm
+[EXIT]   TxnID=TXN735731  Vehicle=UK07123  Slot=1  Entry=23-Apr-2026  05:48 pm  Exit=23-Apr-2026  05:49 pm  Fee=Rs.20.00
+[ENTRY]  TxnID=TXN990047  Vehicle=UK07123  Type=Car  Slot=1  Time=26-Apr-2026  11:09 am
